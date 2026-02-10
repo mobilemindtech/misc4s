@@ -34,3 +34,5 @@ lazy val misc4s =
     )
     // configure Scala-Native settings
     .nativeSettings( /* ... */ ) // defined in sbt-scala-native
+
+publishLocalConfiguration ~= { _.withOverwrite(true) }
